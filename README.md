@@ -1,5 +1,8 @@
 # QAQSly 😵‍💫😵‍💫
 ## Hi there 🥹 I'm QAQSly
+
+[📚 QAQSly 的学习记录](https://qaqsly.github.io/)
+
 <div align="center">
   
 ![Unity](https://img.shields.io/badge/Unity-Learning-000000?style=flat-square&logo=unity)
